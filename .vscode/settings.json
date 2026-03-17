@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "Bank-Management-System--master\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\POOJITHA\\Downloads\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0\\mysql-connector-j-9.5.0.jar",
+        "c:\\Users\\POOJITHA\\Downloads\\Bank-Management-System--master\\lib\\jcalendar-1.4.jar"
+    ]
+}
